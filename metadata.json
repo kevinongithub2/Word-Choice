@@ -1,0 +1,8 @@
+{
+  "name": "SplitWord",
+  "description": "A split-screen word display app supporting keyboard and voice-to-text input.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

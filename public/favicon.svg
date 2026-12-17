@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <clipPath id="splitword-frame">
+      <rect x="2" y="2" width="28" height="28" rx="6" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#splitword-frame)">
+    <rect x="2" y="2" width="14" height="28" fill="#FAFAF9" />
+    <rect x="16" y="2" width="14" height="28" fill="#18181B" />
+  </g>
+  <rect x="2" y="2" width="28" height="28" rx="6" stroke="#18181B" stroke-width="2.5" />
+</svg>
